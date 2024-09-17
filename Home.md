@@ -3,7 +3,7 @@
 
 # インストールとセットアップ
 アプリのインストールとセットアップ方法については以下のリンクから確認できます。
-[インストールとセットアップページ](https://github.com/R1-L1/Agile_Assistant/wiki/Home/_edit#)
+- [インストールとセットアップページ](https://github.com/R1-L1/Agile_Assistant/wiki/Home/インストールとセットアップ)
 
 # 技術スタック
 このプロジェクトでは、以下の技術スタックを使用しています。
@@ -15,11 +15,11 @@
 
 # 詳細仕様情報
 アプリの詳細な機能仕様や、各エンドポイントについては以下のリンクから確認できます。
-[仕様情報ページ](https://github.com/R1-L1/Agile_Assistant/wiki/Home/_edit#)（※実際のリンクを挿入）
+- [仕様情報ページ](https://github.com/R1-L1/Agile_Assistant/wiki/仕様情報)
 
 # 開発ロードマップ
 このアプリの今後の開発計画や進捗状況については、開発ロードマップページで確認できます。
-[開発ロードマップページ](https://github.com/R1-L1/Agile_Assistant/wiki/Home/_edit#)（※実際のリンクを挿入）
+- [開発ロードマップページ](https://github.com/R1-L1/Agile_Assistant/wiki/Home/開発ロードマップ)
 
 # よくある質問（FAQ）
 - Q1. タスクが保存されない場合はどうすればよいですか？
